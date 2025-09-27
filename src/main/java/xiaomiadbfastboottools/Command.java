@@ -41,7 +41,8 @@ public class Command {
         if (System.getProperty("os.name").toLowerCase().contains("linux"))
         	prefix = "";
         else if (System.getProperty("os.name").toLowerCase().contains("mac os"))
-        	prefix = "./";
+        	// prefix = "./";
+        	prefix = "";
         else prefix = "temp/";
     }
     
